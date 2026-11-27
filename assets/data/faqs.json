@@ -1,0 +1,38 @@
+{
+  "title": "FAQs",
+  "intro": "Quick answers to the questions we hear most.",
+  "faqs": [
+    {
+      "q": "Are your sneakers authentic?",
+      "a": "Yes. We work with trusted partner brands and check every pair before it ships."
+    },
+    {
+      "q": "How do I find my size?",
+      "a": "The available sizes are shown on each product card. If you are unsure, contact our support team and we will guide you."
+    },
+    {
+      "q": "How do I place an order?",
+      "a": "Choose your colour, size and quantity, then tap Add to cart. Open your cart, fill in your delivery details, verify your email and pay."
+    },
+    {
+      "q": "Which payment methods do you accept?",
+      "a": "Card, bank, USSD, QR code and transfer, all through the secure Paystack window."
+    },
+    {
+      "q": "Why do I need to verify my email?",
+      "a": "The 6-digit code confirms your email address so your receipt and order updates reach you."
+    },
+    {
+      "q": "How long does delivery take?",
+      "a": "It depends on where you are. We confirm the delivery time when your order is placed and keep you updated until it arrives."
+    },
+    {
+      "q": "Can I return or exchange a pair?",
+      "a": "If your pair is the wrong size, damaged or not as described, contact us within 7 days. Pairs should be unworn and in their original packaging."
+    },
+    {
+      "q": "How do I contact support?",
+      "a": "Call +234 907 769-9170, email contact@gsneakers.com or message us on WhatsApp. We are available 24/7."
+    }
+  ]
+}

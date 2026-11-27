@@ -1,0 +1,49 @@
+{
+  "title": "Privacy Policy",
+  "updated": "Last updated: November 2026",
+  "intro": "This policy explains what information G-Sneakers collects when you use our website, why we collect it and how we look after it.",
+  "sections": [
+    {
+      "heading": "Information we collect",
+      "text": "We only collect what we need to serve you:",
+      "list": [
+        "Your name, email address, phone number and delivery address when you place an order.",
+        "The details of your order, such as the products, sizes, colours and quantities.",
+        "Messages you send us through the contact form or newsletter sign-up."
+      ]
+    },
+    {
+      "heading": "How we use it",
+      "list": [
+        "To process and deliver your order and send your receipt.",
+        "To verify your email address with a one-time code.",
+        "To answer your questions and give you support.",
+        "To send our newsletter, only if you subscribe. You can ask us to stop at any time."
+      ]
+    },
+    {
+      "heading": "Payments",
+      "text": "Payments are handled by Paystack. Your card or bank details are entered on Paystack's secure window and are never seen or stored by us."
+    },
+    {
+      "heading": "Data kept on your device",
+      "text": "Your browser stores your cart, your favourite products and your theme choice on your own device so they are still there when you come back. You can clear them at any time in your browser settings."
+    },
+    {
+      "heading": "Sharing your information",
+      "text": "We do not sell your information. We only share what is needed with the services that help us run your order, such as our payment provider, our email service and delivery partners."
+    },
+    {
+      "heading": "How long we keep it",
+      "text": "We keep order information for as long as needed to deliver your order, handle returns and meet our legal and accounting duties."
+    },
+    {
+      "heading": "Your choices",
+      "text": "You can ask to see, correct or delete the personal information we hold about you, or unsubscribe from our newsletter, by contacting us at contact@gsneakers.com."
+    },
+    {
+      "heading": "Changes to this policy",
+      "text": "If we change this policy we will update the date above. Please check back from time to time."
+    }
+  ]
+}

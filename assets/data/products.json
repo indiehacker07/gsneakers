@@ -1,0 +1,958 @@
+[
+  {
+    "id": 1,
+    "name": "Adistar",
+    "brand": "adidas",
+    "category": "mens",
+    "price": 20000,
+    "oldPrice": 22000,
+    "tag": "Popular",
+    "rating": 3,
+    "colors": [
+      "#ff5a36"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/adidas/Adistar.jpg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 2,
+    "name": "Adizero EVO SL",
+    "brand": "adidas",
+    "category": "mens",
+    "price": 22500,
+    "tag": "Hot",
+    "rating": 4,
+    "colors": [
+      "#9aa0a6"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/adidas/Adizero_EVO_SL.jpg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 3,
+    "name": "Daily 4.0",
+    "brand": "adidas",
+    "category": "mens",
+    "price": 25000,
+    "oldPrice": 27500,
+    "tag": "Sale",
+    "rating": 4.5,
+    "colors": [
+      "#111111"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/adidas/Daily_4.0_Shoes_Black.jpg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 4,
+    "name": "Gazelle Indoor",
+    "brand": "adidas",
+    "category": "mens",
+    "price": 27500,
+    "oldPrice": 29500,
+    "tag": "Popular",
+    "rating": 4,
+    "colors": [
+      "#b3261e"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/adidas/GAZELLE_INDOOR.jpg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 5,
+    "name": "Handball Spezial",
+    "brand": "adidas",
+    "category": "mens",
+    "price": 30000,
+    "tag": "Top Rated",
+    "rating": 5,
+    "colors": [
+      "#6b4a3a"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/adidas/Handball_Snezial.jpg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 6,
+    "name": "Runfalcon",
+    "brand": "adidas",
+    "category": "mens",
+    "price": 32500,
+    "tag": "Best Seller",
+    "rating": 3.5,
+    "colors": [
+      "#111111"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/adidas/Runfalcon.jpg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 7,
+    "name": "Wales Bonner",
+    "brand": "adidas",
+    "category": "mens",
+    "price": 35000,
+    "oldPrice": 37000,
+    "tag": "Top Rated",
+    "rating": 4,
+    "colors": [
+      "#1b2a4a"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/adidas/Wales_Bonner.jpg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 8,
+    "name": "Speed 2.0 Recycled Knit",
+    "brand": "balenciaga",
+    "category": "mens",
+    "price": 37500,
+    "tag": "New",
+    "rating": 3,
+    "colors": [
+      "#111111"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/balansiaga/Speed_2.0 Recycled_Knit.jpg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 9,
+    "name": "Track Runner",
+    "brand": "balenciaga",
+    "category": "mens",
+    "price": 40000,
+    "tag": "Fresh Drop",
+    "rating": 4,
+    "colors": [
+      "#9aa0a6"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/balansiaga/Sport_Drip.jpg",
+      "assets/img/sneakers/balansiaga/Walk_Drip.jpg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 10,
+    "name": "Chuck Taylor Explorer",
+    "brand": "converse",
+    "category": "teenage",
+    "price": 18000,
+    "oldPrice": 20000,
+    "tag": "Hype",
+    "rating": 4.5,
+    "colors": [
+      "#6b4a3a"
+    ],
+    "sizes": [
+      "34",
+      "35",
+      "36",
+      "37",
+      "38"
+    ],
+    "images": [
+      "assets/img/sneakers/converse/Chuck Tailor.PNG"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 11,
+    "name": "Chuck 70 High",
+    "brand": "converse",
+    "category": "teenage",
+    "price": 28000,
+    "tag": "Hot",
+    "rating": 4,
+    "colors": [
+      "#111111",
+      "#ffffff"
+    ],
+    "sizes": [
+      "34",
+      "35",
+      "36",
+      "37",
+      "38"
+    ],
+    "images": [
+      "assets/img/sneakers/converse/Chuck_70_X.PNG",
+      "assets/img/sneakers/converse/Chuck_70_Xxx.PNG"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 12,
+    "name": "Chuck 70 Low",
+    "brand": "converse",
+    "category": "teenage",
+    "price": 42000,
+    "tag": "Hype",
+    "rating": 5,
+    "colors": [
+      "#111111"
+    ],
+    "sizes": [
+      "34",
+      "35",
+      "36",
+      "37",
+      "38"
+    ],
+    "images": [
+      "assets/img/sneakers/converse/Chuck_70_Xx.PNG"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 13,
+    "name": "Chuck Taylor Midnight",
+    "brand": "converse",
+    "category": "teenage",
+    "price": 48000,
+    "oldPrice": 50000,
+    "tag": "Sale",
+    "rating": 3.5,
+    "colors": [
+      "#1b2a4a"
+    ],
+    "sizes": [
+      "34",
+      "35",
+      "36",
+      "37",
+      "38"
+    ],
+    "images": [
+      "assets/img/sneakers/converse/Chuck_Taylor.PNG"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 14,
+    "name": "Ace Leather Sneaker",
+    "brand": "gucci",
+    "category": "mens",
+    "price": 21000,
+    "tag": "Trending",
+    "rating": 4,
+    "colors": [
+      "#111111",
+      "#ffffff"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/gucci/Gucci_Ace_Black.PNG",
+      "assets/img/sneakers/gucci/Gucci_Ace.PNG",
+      "assets/img/sneakers/gucci/Men'_Gucci_Ace2.PNG"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 15,
+    "name": "Ace Bee Sneaker",
+    "brand": "gucci",
+    "category": "mens",
+    "price": 20000,
+    "tag": "Hype",
+    "rating": 3,
+    "colors": [
+      "#ffffff"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/gucci/Men's_Gucci_Ace_Bee-1.PNG",
+      "assets/img/sneakers/gucci/Men's_Gucci_Ace_Bee.PNG"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 16,
+    "name": "Re-Web Sneaker",
+    "brand": "gucci",
+    "category": "mens",
+    "price": 22500,
+    "oldPrice": 24500,
+    "tag": "Trending",
+    "rating": 4,
+    "colors": [
+      "#e8dfd0"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/gucci/Gucci_Re-Web.PNG"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 17,
+    "name": "Web Stripe Sneaker",
+    "brand": "gucci",
+    "category": "mens",
+    "price": 25000,
+    "tag": "Best Seller",
+    "rating": 4.5,
+    "colors": [
+      "#ffffff"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/gucci/Gucci_Sneaker.PNG"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 18,
+    "name": "Stretch Sneaker",
+    "brand": "gucci",
+    "category": "mens",
+    "price": 27500,
+    "tag": "Hype",
+    "rating": 4,
+    "colors": [
+      "#1b2a4a"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/gucci/Gucci_Stretch.jpeg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 19,
+    "name": "Tempo Sneaker",
+    "brand": "gucci",
+    "category": "mens",
+    "price": 30000,
+    "oldPrice": 32000,
+    "tag": "New",
+    "rating": 5,
+    "colors": [
+      "#111111"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/gucci/Gucci_Tempo.PNG"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 20,
+    "name": "Rhyton Drip",
+    "brand": "gucci",
+    "category": "mens",
+    "price": 32500,
+    "tag": "Limited",
+    "rating": 3.5,
+    "colors": [
+      "#e8dfd0"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/gucci/Men's_Drip.PNG"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 21,
+    "name": "G75 Sneaker",
+    "brand": "gucci",
+    "category": "mens",
+    "price": 35000,
+    "tag": "Hot",
+    "rating": 4,
+    "colors": [
+      "#6b4a3a"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/gucci/Men's_G75.PNG"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 22,
+    "name": "Screener Sneaker",
+    "brand": "gucci",
+    "category": "mens",
+    "price": 37500,
+    "oldPrice": 39500,
+    "tag": "Limited",
+    "rating": 3,
+    "colors": [
+      "#111111"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/gucci/Men's_Screener.PNG"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 23,
+    "name": "Air Max 270",
+    "brand": "nike",
+    "category": "mens",
+    "price": 40000,
+    "oldPrice": 44000,
+    "tag": "Sale",
+    "rating": 4,
+    "colors": [
+      "#111111"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/nike/AIR-MAX-270.jpeg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 24,
+    "name": "Court Classic",
+    "brand": "nike",
+    "category": "mens",
+    "price": 18000,
+    "tag": "Fresh Drop",
+    "rating": 4.5,
+    "colors": [
+      "#ffffff",
+      "#111111"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/nike/Nike_MC.jpeg",
+      "assets/img/sneakers/nike/NIKE+COURT.jpeg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 25,
+    "name": "Air Max",
+    "brand": "nike",
+    "category": "mens",
+    "price": 28000,
+    "oldPrice": 30000,
+    "tag": "New",
+    "rating": 4,
+    "colors": [
+      "#ffffff"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/nike/NIKE-AIR-MAX.jpeg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 26,
+    "name": "Air Max Moto",
+    "brand": "nike",
+    "category": "mens",
+    "price": 42000,
+    "tag": "Trending",
+    "rating": 5,
+    "colors": [
+      "#6b4a3a"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/nike/NIKE-AIR-MAX-MOTO.jpeg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 27,
+    "name": "C1TY",
+    "brand": "nike",
+    "category": "mens",
+    "price": 48000,
+    "tag": "Limited",
+    "rating": 3.5,
+    "colors": [
+      "#e8dfd0"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/nike/NIKE-C1TY.jpeg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 28,
+    "name": "MC Trainer",
+    "brand": "nike",
+    "category": "mens",
+    "price": 21000,
+    "oldPrice": 23000,
+    "tag": "Popular",
+    "rating": 4,
+    "colors": [
+      "#9aa0a6"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/nike/NIKE-MC.jpeg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 29,
+    "name": "P-6000",
+    "brand": "nike",
+    "category": "mens",
+    "price": 20000,
+    "tag": "Fresh Drop",
+    "rating": 3,
+    "colors": [
+      "#9aa0a6"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/nike/NIKE-P-6000.jpeg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 30,
+    "name": "Zoom Skylon",
+    "brand": "nike",
+    "category": "mens",
+    "price": 22500,
+    "tag": "Top Rated",
+    "rating": 4,
+    "colors": [
+      "#111111"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/nike/NIKE-ZOOM-SKYLON.jpeg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 31,
+    "name": "Speedcat OG",
+    "brand": "puma",
+    "category": "mens",
+    "price": 25000,
+    "oldPrice": 27000,
+    "tag": "New",
+    "rating": 4.5,
+    "colors": [
+      "#b3261e",
+      "#9aa0a6"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "images": [
+      "assets/img/sneakers/puma/Speedcat-OG.jpeg",
+      "assets/img/sneakers/puma/Speedcat-OG.jpg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 32,
+    "name": "Classic Slip-On",
+    "brand": "vans",
+    "category": "teenage",
+    "price": 27500,
+    "tag": "Trending",
+    "rating": 4,
+    "colors": [
+      "#e8dfd0",
+      "#111111"
+    ],
+    "sizes": [
+      "34",
+      "35",
+      "36",
+      "37",
+      "38"
+    ],
+    "images": [
+      "assets/img/sneakers/vans/Classic-SlipOn.jpg",
+      "assets/img/sneakers/vans/Premium-Classic-SlipOn.png.jpg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 33,
+    "name": "MidSlip Puff",
+    "brand": "vans",
+    "category": "teenage",
+    "price": 30000,
+    "tag": "Limited",
+    "rating": 5,
+    "colors": [
+      "#6b4a3a"
+    ],
+    "sizes": [
+      "34",
+      "35",
+      "36",
+      "37",
+      "38"
+    ],
+    "images": [
+      "assets/img/sneakers/vans/MidSlip-Puff.jpg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 34,
+    "name": "Old Skool Classic",
+    "brand": "vans",
+    "category": "teenage",
+    "price": 32500,
+    "oldPrice": 34500,
+    "tag": "Best Seller",
+    "rating": 3.5,
+    "colors": [
+      "#111111"
+    ],
+    "sizes": [
+      "34",
+      "35",
+      "36",
+      "37",
+      "38"
+    ],
+    "images": [
+      "assets/img/sneakers/vans/Old-Skool.jpeg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 35,
+    "name": "Skate Era",
+    "brand": "vans",
+    "category": "teenage",
+    "price": 35000,
+    "tag": "Fresh Drop",
+    "rating": 4,
+    "colors": [
+      "#e0b100"
+    ],
+    "sizes": [
+      "34",
+      "35",
+      "36",
+      "37",
+      "38"
+    ],
+    "images": [
+      "assets/img/sneakers/vans/Skate_Era.jpg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 36,
+    "name": "Skate Rowley",
+    "brand": "vans",
+    "category": "teenage",
+    "price": 37500,
+    "tag": "Popular",
+    "rating": 3,
+    "colors": [
+      "#6b7a5a"
+    ],
+    "sizes": [
+      "34",
+      "35",
+      "36",
+      "37",
+      "38"
+    ],
+    "images": [
+      "assets/img/sneakers/vans/Skate_Rowley.jpg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 37,
+    "name": "Skate Authentic",
+    "brand": "vans",
+    "category": "teenage",
+    "price": 40000,
+    "oldPrice": 42000,
+    "tag": "Top Rated",
+    "rating": 4,
+    "colors": [
+      "#6b7a5a"
+    ],
+    "sizes": [
+      "34",
+      "35",
+      "36",
+      "37",
+      "38"
+    ],
+    "images": [
+      "assets/img/sneakers/vans/Skate-Authentic.jpg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  },
+  {
+    "id": 38,
+    "name": "Vansza Knu",
+    "brand": "vans",
+    "category": "teenage",
+    "price": 18000,
+    "tag": "Hot",
+    "rating": 4.5,
+    "colors": [
+      "#111111"
+    ],
+    "sizes": [
+      "34",
+      "35",
+      "36",
+      "37",
+      "38"
+    ],
+    "images": [
+      "assets/img/sneakers/vans/Vansza_Knu.jpg"
+    ],
+    "description": "Crafted for all-day comfort with a clean, confident look that works from the street to the weekend."
+  }
+]

@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>G-Sneakers</title>
+
+  <!-- apply saved theme before the page paints -->
+  <script>
+    try { if (localStorage.getItem("theme") === "dark") document.documentElement.setAttribute("data-theme", "dark"); } catch (e) {}
+  </script>
+
+  <!-- favicon -->
+  <link rel="icon" href="assets/img/favicon.png">
+
+  <!-- our main styles -->
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- googlefonts styles cdn -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- fontawesome icons cdn -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- aos animaton on scroll -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+</head>
+
+<body>
+  <!-- page Loader -->
+  <div class="loader" id="loader" >
+    <div class="loader-circle">
+      <span class="ring ring-1"></span>
+      <span class="ring ring-2"></span>
+      <span class="ring ring-3"></span>
+    </div>
+  </div>
+  <!-- page Loader close -->
+
+  <!-- navigation Bars -->
+  <header class="navbar">
+    <!-- navbar brand image -->
+    <a href="#home" class="brand" aria-label="G-Sneaker home"><img src="assets/img/brand.png" alt="brand-gsneakers"></a>
+
+    <!-- navbar links -->
+    <nav id="menu" class="links" aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#products">Our Products</a>
+      <a href="#services">Our Services</a>
+      <a href="#about-us">About Us</a>
+      <a href="#contact-us">Contact Us</a>
+    </nav>
+
+    <!-- navbars buttons/icons -->
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeBtn" aria-label="Switch to dark theme" title="Dark theme" aria-pressed="false"><i class="fa-solid fa-moon"></i></button>
+      <button class="icon-btn" data-open="cart" aria-label="Open cart"><i class="fa-solid fa-basket-shopping"></i><span class="count" data-count>0</span></button>
+      <button class="icon-btn burger" id="burger" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </header>
+  <!-- navigation bars close -->
+
+  <!-- body -->
+  <main>
+    <!-- home -->
+    <section id="home" class="hero">
+      <div class="hero-text" data-aos="fade-right" data-aos-duration="2000">
+          <!-- brand title -->
+          <img src="assets/img/brand.png" alt="">
+
+          <!-- home text -->
+          <h1>Every step is a statement.</h1>
+          <p>Your home for fresh, authentic sneakers from the brands you love. Take your time, look around, and find the pair that feels like you.</p>
+          <blockquote>“Great shoes take you great places.”</blockquote>
+
+          <!-- cta buttons -->
+          <div class="cta">
+            <a href="#services" class="btn btn-outline">Learn more <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#products" class="btn btn-solid">Shop now <i class="fa-solid fa-bag-shopping"></i></a>
+          </div>
+      </div>
+
+      <!-- home image -->
+      <div class="hero-img" data-aos="fade-left" data-aos-duration="2000"><img src="assets/img/gsneakers.png" alt=""></div>
+    </section>
+    <!-- home close -->
+
+    <!-- our produts -->
+    <section id="products" class="shop">
+      <img class="headings" src="assets/img/headings/our_products.png" alt="">
+      <p class="section-text"><strong>Find your next favourite pair.</strong> <br>View and explore quality sneakers from our partner brands, with a large collection gathered in one place. <br>Search, filter and sort to get to your perfect pair quickly.</p>
+
+      <!-- search bar -->
+      <div class="bar">
+        <select id="shopCat" aria-label="Categories"></select>
+
+        <div class="search">
+          <input
+            id="shopQ"
+            type="search"
+            placeholder="Search products"
+            aria-label="Search products">
+          <i class="fa-solid fa-magnifying-glass" id="shopQIcon"></i>
+          <button type="button" id="shopQClear" class="s-clear" aria-label="Clear search" hidden><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <button id="shopFilterBtn" class="filter-btn" aria-label="Filter">
+          <i class="fa-solid fa-sliders"></i>
+        </button>
+      </div>
+
+      <!-- filters -->
+      <div id="shopFilters" class="filters" hidden>
+        <label>Brand
+          <select id="shopBrand"></select>
+        </label>
+
+        <label>Color
+          <select id="shopColor"></select>
+        </label>
+
+        <label>Size
+          <select id="shopSize"></select>
+        </label>
+
+        <label>Sort
+          <select id="shopSort">
+            <option value="">Default</option>
+            <option value="az">Name A-Z</option>
+            <option value="za">Name Z-A</option>
+            <option value="low">Price low-high</option>
+            <option value="high">Price high-low</option>
+          </select>
+        </label>
+
+        <button id="shopClear" class="ghost">Clear</button>
+      </div>
+
+      <!-- brand chips -->
+      <div id="shopBrands" class="chips"></div>
+
+      <!-- product cards -->
+      <div id="shopGrid" class="grid">
+        <p class="msg">Loading products...</p>
+      </div>
+
+      <div class="more-wrap">
+        <button id="shopMore" class="primary more" hidden>View more products</button>
+      </div>
+
+      <!-- cart + checkout popup -->
+      <div id="shopOverlay" class="overlay" hidden>
+        <div class="modal" role="dialog" aria-modal="true">
+          <button class="x" id="shopClose" aria-label="Close">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+          <div id="shopModalBody"></div>
+        </div>
+      </div>
+
+      <!-- small message popup -->
+      <div id="shopToast" class="toast" role="status"></div>
+
+
+    </section>
+    <!-- our products close -->
+
+    <!-- our services + why choose us (merged) -->
+    <section id="services" class="why">
+      <img class="headings" src="assets/img/headings/our_services.png" alt="">
+      <h2>Everything you need for a great pair.</h2>
+      <p>From finding your style to getting it to your door, we take care of the details so you can enjoy the fun part.<br>Buying sneakers should feel exciting, not stressful. We keep things simple, honest and friendly from the first click to the moment you lace up.</p>
+
+      <div class="why-us">
+        <div class="why-col" data-aos="fade-right" data-aos-duration="2000">
+          <div class="why-items">
+            <div><p><i class="fa-solid fa-certificate"></i></p></div>
+            <div><h3>Authentic sourcing</h3><span>We work with trusted partner brands and check each pair before it reaches you.</span></div>
+          </div>
+
+          <div class="why-items">
+            <div><p><i class="fa-solid fa-boxes-stacked"></i></p></div>
+            <div><h3>A wide collection</h3><span>Men, women, teen, kids and more, all gathered in one place.</span></div>
+          </div>
+
+          <div class="why-items">
+            <div><p><i class="fa-solid fa-ruler"></i></p></div>
+            <div><h3>Sizing help</h3><span>Measurements and size options are listed on every product, and our team is happy to guide you.</span></div>
+          </div>
+
+          <div class="why-items">
+            <div><p><i class="fa-solid fa-lock"></i></p></div>
+            <div><h3>Secure checkout</h3><span>Pay by card, bank transfer or gift card, and receive a receipt by email.</span></div>
+          </div>
+
+          <div class="why-items">
+            <div><p><i class="fa-solid fa-truck-fast"></i></p></div>
+            <div><h3>Delivery to your door</h3><span>Careful packing and reliable shipping, with updates along the way.</span></div>
+          </div>
+        </div>
+
+        <div class="why-col" data-aos="fade-left" data-aos-duration="2000">
+          <div class="why-items">
+            <div><p><i class="fa-solid fa-headset"></i></p></div>
+            <div><h3>Friendly support</h3><span>Questions before or after your order? We are always around.</span></div>
+          </div>
+
+          <div class="why-items">
+            <div><p><i class="fa-solid fa-circle-check"></i></p></div>
+            <div><h3>Authentic pairs</h3><span>Every sneaker is checked before it ships, so what you see is what you get.</span></div>
+          </div>
+
+          <div class="why-items">
+            <div><p><i class="fa-solid fa-tag"></i></p></div>
+            <div><h3>Clear and fair prices</h3><span>The price and any discount are shown up front. No surprises at checkout.</span></div>
+          </div>
+
+          <div class="why-items">
+            <div><p><i class="fa-solid fa-mobile-screen"></i></p></div>
+            <div><h3>Easy on every screen</h3><span>Shop comfortably on your phone, tablet or computer.</span></div>
+          </div>
+
+          <div class="why-items">
+            <div><p><i class="fa-solid fa-user-group"></i></p></div>
+            <div><h3>Real people, any time</h3><span>Our help and support team is here 24/7 to answer your questions.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- our services + why choose us close -->
+
+    <!-- our brands -->
+    <section id="brands">
+      <div class="sub-block" data-aos="fade-up" data-aos-duration="2000">
+        <h3>Brands you know and trust.</h3>
+
+        <!-- brand images  -->
+        <div class="brands">
+          <img src="assets/img/brands/adidas.png" alt="adidas">
+          <img src="assets/img/brands/armani.png" alt="armani">
+          <img src="assets/img/brands/balansiaga.png" alt="balansiaga">
+          <img src="assets/img/brands/converse.png" alt="converse">
+          <img src="assets/img/brands/dior.png" alt="dior">
+          <img src="assets/img/brands/gucci.png" alt="gucci">
+          <img src="assets/img/brands/nike.png" alt="nike">
+          <img src="assets/img/brands/puma.png" alt="puma">
+          <img src="assets/img/brands/supreme.png" alt="supreme">
+          <img src="assets/img/brands/vans.png" alt="vans">
+        </div>
+
+      </div>
+    </section>
+    <!-- brands close -->
+
+    <!-- testimonials review -->
+    <section id="testimonials">
+      <div class="testimonials" data-aos="fade-up" data-aos-duration="2000">
+        <div class="testimonials-boxes">
+          <span><img src="assets/img/testimonials/1.jpg" alt="testimonials"></span>
+          <span><img src="assets/img/testimonials/2.jpeg" alt="testimonials"></span>
+          <span><img src="assets/img/testimonials/3.png" alt="testimonials"></span>
+          <span><img src="assets/img/testimonials/4.webp" alt="testimonials"></span>
+          <span><img src="assets/img/testimonials/5.jpeg" alt="testimonials"></span>
+          <span><img src="assets/img/testimonials/6.jpeg" alt="testimonials"></span>
+        </div>
+        <div class="rate"><b>★★★★★</b>4.9 out of 5</div>
+        <div id="t"></div>
+      </div>
+    </section>
+    <!-- testimonials review close -->
+
+
+    <!-- about us -->
+    <section id="about-us">
+      <img class="headings" src="assets/img/headings/about_us.png" alt="">
+
+        <div class="about-us">
+          <!-- storefront image -->
+          <div class="about-image" data-aos="fade-left" data-aos-duration="2000"><img src="assets/img/storefront.jpg" alt="G-Sneaker store"></div>
+
+          <!-- about us text -->
+          <div class="about-text" data-aos="fade-right" data-aos-duration="2000">
+            Guarantee Sneakers <strong><em>(G-Sneakers)</em></strong> started with a simple love for sneakers. We saw how hard it could be to find authentic pairs, clear prices and honest advice in one place, so we decided to build it ourselves. Today we bring together popular brands and a growing collection, and we treat every customer the way we would like to be treated.
+            <br><br><strong>Our mission:</strong> <em>To make authentic, stylish footwear easy to find and easy to love.</em><br>
+            <br><strong>Our story paragraph:</strong> What began as a passion has grown into a team of friends who care about quality, service and style. Behind every order is a real person checking, packing and sending it with care. </div>
+        </div>
+
+      <!-- our team -->
+      <h3 class="team-title">MEET OUR TEAMS</h3>
+      <div class="our-team">
+        <div class="team" data-aos="fade-left" data-aos-duration="2000">
+          <img src="assets/img/team/founder_ceo.png" alt="Mu’awuya Bello">
+          <strong>HEAD OF SALES</strong><h3>BELLO MU'AWUYA</h3>
+          <p><em>Finds the best pairs and the best deals.</em></p>
+        </div>
+
+        <div class="team" data-aos="fade-up" data-aos-duration="2000">
+          <img src="assets/img/team/head_of_sales.png" alt="Ibrahim Muhammad">
+          <strong>FOUNDER, CEO</strong><h3>IBRAHIM BELLO ADAM</h3>
+          <p><em>Keeps the vision clear and the standards high.</em></p>
+        </div>
+
+        <div class="team" data-aos="fade-right" data-aos-duration="2000">
+          <img src="assets/img/team/logistic_lead.png" alt="Musa Nakodi Shaba">
+          <strong>LOGISTIC HEAD</strong><h3>MUSA NAKODI SHABA</h3>
+          <p><em>Makes sure your order arrives safe and on time.</em></p>
+        </div>
+
+      </div>
+    </section>
+    <!-- about us close -->
+
+    <!-- contact us -->
+    <section id="contact-us">
+      <img class="headings" src="assets/img/headings/contact_us.png" alt="">
+      <p>Questions, sizing advice or just want to say hello? We’d love to hear from you. <br>Reach us any way that suits you and we’ll reply as soon as we can.</p>
+
+      <div class="contacts">
+          <div class="contact-list" data-aos="fade-left" data-aos-duration="2000">
+            <div class="contact-item">
+              <p><i class="fa-solid fa-phone"></i></p>
+              <p><strong>Phone:</strong><br> <a href="tel:+2349077699170">+234 907 769-9170</a></p>
+            </div>
+
+            <div class="contact-item">
+              <p><i class="fa-solid fa-envelope"></i></p>
+              <p><strong>E-mail:</strong><br> <a href="mailto:huxaiphasalihuushama@gmail.com">contact@gsneakers.com</a></p>
+            </div>
+
+            <div class="contact-item">
+              <p><i class="fa-solid fa-location-dot"></i></p>
+              <p><strong>Address:</strong><br> Lagos, Kaduna Road, Kagara Niger State-Nigeria.</p>
+            </div>
+
+            <div class="contact-item">
+              <p><i class="fa-solid fa-clock"></i></p>
+              <p><strong>Support Hours:</strong><br> 24/7</p>
+            </div>
+
+            <!-- map location - address -->
+            <div class="map">
+              <iframe
+                title="G-Sneakers location: Kagara, Niger State, Nigeria"
+                src="https://maps.google.com/maps?q=Kagara%2C%20Niger%20State%2C%20Nigeria&amp;z=13&amp;output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen></iframe>
+            </div>
+            <a class="map-link" href="https://maps.app.goo.gl/M6qSJJAx2mMgo1qx8" target="_blank" rel="noopener"><i class="fa-solid fa-diamond-turn-right"></i> Open in Google Maps</a>
+          </div>
+
+          <!-- contact us form -->
+          <div class="form" data-aos="fade-right" data-aos-duration="2000">
+            <form class="form" id="contactForm" >
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="Name" aria-label="Name" required>
+              <input id="subject" name="subject" type="text" placeholder="Subject" aria-label="Subject" required>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="Email Address" aria-label="Email" required>
+              <input type="text" name="website" id="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <textarea id="message" name="message" rows="4" placeholder="Write your message..." aria-label="Message" required></textarea>
+              <button type="submit"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+              <p class="form-msg" id="contactMsg"></p>
+            </form>
+          </div>
+        </div>
+
+    </section>
+    <!-- contsct us close -->
+  </main>
+  <!-- body close -->
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+
+      <!-- about -->
+      <div class="f-col f-about">
+        <a href="#home" class="f-brand" aria-label="G-Sneakers home"><img src="assets/img/brand.png" alt="G-Sneakers"></a>
+        <p>Fresh, authentic sneakers from the brands you love. Every step is a statement.</p>
+      </div>
+
+      <!-- quick links -->
+      <nav class="f-col" aria-label="Quick links">
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Our Products</a></li>
+          <li><a href="#services">Our Services</a></li>
+          <li><a href="#about-us">About Us</a></li>
+          <li><a href="#contact-us">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <!-- social media (names, not icons) -->
+      <div class="f-col f-social">
+        <h4>Follow us</h4>
+        <ul>
+          <li><a href="#" target="_blank" rel="noopener">X</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="#" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Telegram</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Reddit</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Discord</a></li>
+          <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+
+      <!-- contacts -->
+      <div class="f-col f-contact">
+        <h4>Contact us</h4>
+        <ul>
+          <li><span>Phone</span><a href="tel:+2349077699170">+234 907 769-9170</a></li>
+          <li><span>Email</span><a href="mailto:contact@gsneakers.com">contact@gsneakers.com</a></li>
+          <li><span>Address</span>Lagos, Kaduna Road, Kagara, Niger State, Nigeria</li>
+          <li><span>Support hours</span>24/7</li>
+        </ul>
+      </div>
+
+      <!-- newsletter -->
+      <div class="f-col f-news">
+        <h4>Newsletter</h4>
+        <p>New arrivals and offers, straight to your inbox.</p>
+        <form class="news-form" id="newsForm" novalidate>
+          <input id="newsEmail" type="email" autocomplete="email" placeholder="Your email address" aria-label="Email address for the newsletter" required>
+          <button type="submit">Subscribe</button>
+        </form>
+        <p class="news-msg" id="newsMsg" role="status"></p>
+      </div>
+
+    </div>
+
+    <!-- bottom bar -->
+    <div class="footer-bottom">
+      <div class="footer-bottom-inner">
+        <nav class="footer-links" aria-label="Help and legal">
+          <a href="#" data-info="help">Helps</a>
+          <a href="#" data-info="faqs">FAQs</a>
+          <a href="#" data-info="terms">Terms</a>
+          <a href="#" data-info="privacy">Policy</a>
+        </nav>
+        <p class="copy">© <span id="year">2026</span> <strong>G-Sneaker</strong> All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <!-- footer close -->
+
+  <!-- info popup: Help & Support, FAQs, Terms, Privacy (text comes from json/help, faqs, privacy, terms) -->
+  <div id="infoOverlay" class="info-overlay" hidden>
+    <div class="info-modal" role="dialog" aria-modal="true" aria-labelledby="infoTitle">
+      <button class="x" id="infoClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      <div class="co-brand"><img src="assets/img/brand.png" alt="G-Sneakers"></div>
+      <div class="info-scroll" id="infoBody"></div>
+    </div>
+  </div>
+
+  <!-- fixed Social icons on the left side -->
+  <aside class="socials-fixed" aria-label="Social media">
+    <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+    <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+    <a href="#" aria-label="Threads"><i class="fa-brands fa-threads"></i></a>
+    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+    <a href="#" aria-label="Reddit"><i class="fa-brands fa-reddit"></i></a>
+    <a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+  </aside>
+
+  <!-- fixed Cart and WhatsApp (bottom left). -->
+  <div class="fixed-left">
+    <button class="round-fixed-left" data-open="cart" aria-label="Open cart"><i class="fa-solid fa-basket-shopping"></i><span class="count" data-count>0</span></button>
+    <a class="round-fixed-left whatsapp" href="https://wa.me/+2348142132219" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  </div>
+
+  <!-- Up and down buttons (bottom right) -->
+  <div class="fixed-right">
+    <button class="round" id="prevBtn" aria-label="Previous section"><i class="fa-solid fa-chevron-up"></i></button>
+    <button class="round" id="nextBtn" aria-label="Next section"><i class="fa-solid fa-chevron-down"></i></button>
+  </div>
+
+
+  <!-- settings: edit these files to change the site (loaded before main.js) -->
+  <script src="assets/configs/site.js"></script>
+  <script src="assets/configs/shop.js"></script>
+  <script src="assets/configs/checkout.js"></script>
+  <script src="assets/configs/products-backup.js"></script>
+
+  <!-- our main scripts -->
+  <script src="assets/js/main.js"></script>
+
+  <!-- paystack javscript cdn link -->
+  <script src="https://js.paystack.co/v1/inline.js"></script>
+
+  <!-- email validation script -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js"></script>
+
+  <!-- aos animaton on scroll -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>AOS.init((window.GS_CONFIG && GS_CONFIG.site && GS_CONFIG.site.aos) || {});</script>
+
+</body>
+</html>

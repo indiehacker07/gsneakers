@@ -1,0 +1,108 @@
+G-SNEAKERS PROJECT: EDUCATIONAL CASE STUDY LICENSE
+===================================================
+
+Copyright (c) 2026 Huzaifa Salihu Ushama. All rights reserved,
+except for the permissions given below.
+
+Project:        G-Sneakers web project
+Business name:  G-Sneakers
+Owner:          Huzaifa Salihu Ushama
+Contact:        [email address]
+
+
+1. ABOUT THIS PROJECT
+---------------------
+This is a personal project by Huzaifa Salihu Ushama for his business
+name, G-Sneakers. It is archived as a case study of a simple, low-cost
+way to build a good online shop that serves both clients (shoppers)
+and the admin (the owner) at the same time:
+
+  - A plain HTML, CSS and JavaScript website.
+  - Google Sheets as the product list, so the admin adds, edits and
+    removes products without any code or admin dashboard.
+  - Cloudinary for product pictures.
+  - Vercel to host the website and its small backend.
+  - Paystack for payments and Gmail for confirmation codes and receipts.
+
+
+2. PERMISSION (STUDENT AND EDUCATIONAL USE ONLY)
+------------------------------------------------
+Students, teachers and learners may view, run, study, copy and modify
+the source code of this project, free of charge, for NON-COMMERCIAL
+EDUCATIONAL purposes only. This includes:
+
+  - coursework, assignments and classroom demonstrations;
+  - student projects and case studies;
+  - personal learning and portfolio pieces that show what you learned
+    (with the credit described in section 3).
+
+Educational institutions and libraries may keep archived copies of this
+project for teaching and reference, as long as this licence file stays
+with every copy.
+
+
+3. CONDITIONS
+-------------
+You must:
+
+  a) keep this LICENSE.txt and the copyright notice with the project;
+  b) give credit: "Based on the G-Sneakers project by Huzaifa Salihu
+     Ushama";
+  c) clearly mark any changes you made as your own modifications;
+  d) use your OWN business name, logo, text, team details and pictures
+     in your student project (see section 4).
+
+
+4. WHAT IS NOT PERMITTED
+------------------------
+You may NOT:
+
+  a) use this project, or any part of it, for commercial purposes,
+     including running a real store, taking real payments, or building
+     a website for a paying client;
+  b) sell, rent, sublicense or redistribute it for payment;
+  c) use the name "G-Sneakers", its logo, brush-stroke brand look,
+     written content, team names, photos or any other brand material
+     to represent a business or person. These are NOT licensed to you
+     and remain the property of the owner;
+  d) remove or change the copyright or licence notices;
+  e) claim that you are the original author of this project;
+  f) use real customer data with it. Students must use Paystack TEST
+     keys and sample data only.
+
+
+5. THIRD-PARTY SERVICES AND LIBRARIES
+-------------------------------------
+This project connects to or uses services and tools such as Google
+Sheets, Google Fonts, Font Awesome, Cloudinary, Vercel, Paystack, Gmail,
+Node.js, Express, CORS and Nodemailer. They belong to their owners and
+are covered by their own licences and terms. This licence does not
+change them, and you must follow them.
+
+
+6. DRAFT LEGAL TEXT
+-------------------
+The privacy policy and terms of service in the data folder are drafts
+written for this case study. They are not legal advice. A real business
+must have its own versions reviewed by a qualified person.
+
+
+7. NO WARRANTY
+--------------
+This project is provided "as is", without warranty of any kind. The
+owner is not responsible for any loss, damage or claim that comes from
+using it.
+
+
+8. ENDING OF THIS LICENCE
+-------------------------
+If you break these terms, your permission to use the project ends
+automatically and you must stop using it and delete your copies.
+
+
+9. GOVERNING LAW AND COMMERCIAL REQUESTS
+----------------------------------------
+This licence is governed by the laws of the Federal Republic of
+Nigeria. To ask for any other use, including commercial use, contact
+the owner in writing using the contact above. Nothing is allowed
+beyond this licence unless the owner agrees in writing.

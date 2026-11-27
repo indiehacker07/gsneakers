@@ -1,0 +1,47 @@
+{
+  "title": "Help & Support",
+  "intro": "Our team is here 24/7. Reach us the quickest way for you, or read the answers below.",
+  "links": [
+    {
+      "label": "Call us",
+      "href": "tel:+2349077699170",
+      "icon": "fa-solid fa-phone"
+    },
+    {
+      "label": "Email us",
+      "href": "mailto:contact@gsneakers.com",
+      "icon": "fa-solid fa-envelope"
+    },
+    {
+      "label": "WhatsApp",
+      "href": "https://wa.me/+2348142132219",
+      "icon": "fa-brands fa-whatsapp"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Placing an order",
+      "text": "Add your pair to the cart, enter your delivery details and verify your email with the 6-digit code we send you. Then pay securely and we will email your receipt."
+    },
+    {
+      "heading": "Choosing a size",
+      "text": "Sizes are listed on every product. If you are between sizes or not sure, message us before you order and we will help you pick the right one."
+    },
+    {
+      "heading": "Payments",
+      "text": "You can pay by card, bank, USSD, QR code or transfer on the secure Paystack window. We never see or store your card details."
+    },
+    {
+      "heading": "Delivery",
+      "text": "Every order is packed with care and we send updates along the way. Delivery time depends on your location, and we confirm it once your order is placed."
+    },
+    {
+      "heading": "Something wrong with your order?",
+      "text": "If your pair arrives damaged, wrong or not as described, contact us within 7 days with your order reference and a few photos, and we will make it right."
+    },
+    {
+      "heading": "Support hours",
+      "text": "We are available 24/7 by phone, email and WhatsApp."
+    }
+  ]
+}
